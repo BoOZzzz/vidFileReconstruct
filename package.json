@@ -1,0 +1,13 @@
+{
+  "name": "vidfilereconstruct",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "crawl": "node sample_link_crawler.js"
+  },
+  "dependencies": {
+    "puppeteer": "^24.16.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}

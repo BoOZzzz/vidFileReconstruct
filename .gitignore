@@ -1,0 +1,16 @@
+node_modules/
+__pycache__/
+*.py[cod]
+
+downloads/
+input/
+work/
+output/
+*.part
+
+.agents/
+
+captured_requests.txt
+requests.txt
+response.html
+search.txt
